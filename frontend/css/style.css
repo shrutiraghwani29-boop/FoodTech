@@ -1,0 +1,316 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f4ef;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background: #8b4513;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+header h2 {
+    color: white;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 15px;
+}
+
+header button {
+    width: auto;
+    margin-top: 12px;
+    background: white;
+    color: #8b4513;
+}
+
+/* Main container */
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+/* Sections and cards */
+
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #8b4513;
+    margin-bottom: 18px;
+}
+
+h3 {
+    color: #a0522d;
+    margin-bottom: 15px;
+}
+
+h4 {
+    color: #8b4513;
+    margin-bottom: 8px;
+}
+
+/* Welcome page */
+
+.welcome-section {
+    text-align: center;
+    padding: 55px 25px;
+}
+
+.welcome-section p {
+    margin-bottom: 25px;
+}
+
+.home-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.home-buttons a button {
+    min-width: 130px;
+}
+
+/* Login page */
+
+.login-container {
+    width: 90%;
+    max-width: 950px;
+    min-height: 500px;
+    margin: 60px auto;
+    display: flex;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+}
+
+.login-left,
+.login-right {
+    width: 50%;
+    padding: 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-left {
+    background: #8b4513;
+    color: white;
+    text-align: center;
+}
+
+.login-left h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.login-right h2 {
+    color: #8b4513;
+}
+
+/* Forms */
+
+.form-section {
+    max-width: 500px;
+    margin: 30px auto;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    margin-bottom: 10px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #a0522d;
+    box-shadow: 0 0 4px rgba(160, 82, 45, 0.25);
+}
+
+/* Checkboxes */
+
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 8px;
+}
+
+/* Buttons */
+
+button {
+    background: #a0522d;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 12px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #703515;
+}
+
+button:disabled {
+    background: #999;
+    cursor: not-allowed;
+}
+
+/* Links */
+
+a {
+    color: #a0522d;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.register-link {
+    margin-top: 20px;
+}
+
+/* Lists and content */
+
+#foodList,
+#cartItems,
+#sellerFoodList,
+#ordersList,
+#pendingSellers,
+#allSellers,
+#deliveryBoyList,
+#deliveryList,
+#trackingSection,
+#paymentSection,
+#addressList {
+    margin-top: 15px;
+}
+
+#foodList > div,
+#cartItems > div,
+#sellerFoodList > div,
+#ordersList > div,
+#pendingSellers > div,
+#allSellers > div,
+#deliveryBoyList > div,
+#deliveryList > div,
+#addressList > div,
+.card {
+    background: #faf7f2;
+    border: 1px solid #eadfd3;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 7px;
+}
+
+#foodList p,
+#cartItems p,
+#sellerFoodList p,
+#ordersList p,
+#deliveryList p {
+    margin-bottom: 6px;
+}
+
+/* Messages */
+
+#messageBox,
+#addressMessage {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Utility */
+
+.hidden {
+    display: none !important;
+}
+
+/* Responsive design */
+
+@media (max-width: 700px) {
+
+    .container {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    .login-container {
+        flex-direction: column;
+        margin: 20px auto;
+    }
+
+    .login-left,
+    .login-right {
+        width: 100%;
+        padding: 30px 22px;
+    }
+
+    .home-buttons {
+        flex-direction: column;
+    }
+
+    .home-buttons a button {
+        width: 100%;
+    }
+
+    button {
+        max-width: 100%;
+    }
+}

@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Home Food Maker</title>
+   <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Home Food Maker</h1>
+    <p>Join Our Homemade Food Community</p>
+</header>
+
+<main class="container">
+
+    <section class="form-section">
+
+        <h2>Create Your Account</h2>
+
+        <div id="messageBox"></div>
+
+        <form id="registerForm">
+
+            <label for="fullName">Full Name</label>
+            <input
+                type="text"
+                id="fullName"
+                placeholder="Enter your full name"
+                maxlength="100"
+                required
+            >
+
+            <label for="registerEmail">Email</label>
+            <input
+                type="email"
+                id="registerEmail"
+                placeholder="Enter your email"
+                required
+            >
+
+            <label for="phone">Phone Number</label>
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Enter your phone number"
+                required
+            >
+
+            <label for="registerPassword">Password</label>
+            <input
+                type="password"
+                id="registerPassword"
+                placeholder="Create a password"
+                minlength="8"
+                required
+            >
+
+            <label for="role">Register As</label>
+            <select id="role" required>
+                <option value="">Select Your Role</option>
+                <option value="CUSTOMER">Customer</option>
+                <option value="SELLER">Seller</option>
+            </select>
+
+            <button type="submit">Register</button>
+
+        </form>
+
+        <p>
+            Already have an account?
+            <a href="login.html">Login here</a>
+        </p>
+
+        <a href="index.html">Back to Home</a>
+
+    </section>
+
+</main>
+
+<script src="../js/app.js"></script>
+
+</body>
+</html>
